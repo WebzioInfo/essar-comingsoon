@@ -58,8 +58,10 @@ export default function Home() {
             right knowledge to run a <span className="highlight">sustainable and profitable plant</span>.
           </div>
         </div>
+       <div className="redesign-notice text-center text-[#e6d8b8] mt-6 text-lg opacity-80 animate-fadeIn">
+        We are redesigning. Thanks for checking — we will finish soon.
+      </div>
 
-       
 
         <Countdown />
         <NotifySection />
@@ -100,6 +102,41 @@ export default function Home() {
           letter-spacing: 2px;
           font-weight: 300;
         }
+
+        .redesign-notice {
+  color: #034866;
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 1.125rem; /* ~text-lg */
+  letter-spacing: 0.5px;
+  font-weight: 500;
+  opacity: 0.9;
+  animation: fadeIn 1.8s ease-in-out forwards, glowPulse 4s ease-in-out infinite alternate;
+}
+
+/* Fade-in entrance animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 0.9;
+    transform: translateY(0);
+  }
+}
+
+/* Soft glowing pulse in white-blue tones */
+@keyframes glowPulse {
+  from {
+    text-shadow: 0 0 6px rgba(255, 255, 255, 0.3),
+                 0 0 12px rgba(3, 72, 102, 0.3);
+  }
+  to {
+    text-shadow: 0 0 12px rgba(255, 255, 255, 0.7),
+                 0 0 24px rgba(3, 72, 102, 0.6);
+  }
+}
 
         .wave-divider {
           width: 100%;
